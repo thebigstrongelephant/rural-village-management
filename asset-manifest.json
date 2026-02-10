@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/rural-village-management/static/css/main.5273b7af.css",
+    "main.js": "/rural-village-management/static/js/main.09f65348.js",
+    "index.html": "/rural-village-management/index.html",
+    "main.5273b7af.css.map": "/rural-village-management/static/css/main.5273b7af.css.map",
+    "main.09f65348.js.map": "/rural-village-management/static/js/main.09f65348.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5273b7af.css",
+    "static/js/main.09f65348.js"
+  ]
+}
